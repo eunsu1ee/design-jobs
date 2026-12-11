@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-11T05:34:09+09:00",
+ "updated": "2026-12-11T10:07:06+09:00",
  "sources": {
   "saramin": {
    "ok": true,
    "count": 0,
    "note": "비활성화됨",
-   "at": "2026-12-11T05:34:09+09:00"
+   "at": "2026-12-11T10:07:06+09:00"
   },
   "wanted": {
    "ok": false,
    "error": "원티드 양쪽 경로 차단 (jobs 403 / search 403)",
-   "at": "2026-12-11T05:34:09+09:00"
+   "at": "2026-12-11T10:07:06+09:00"
   },
   "jobkorea": {
    "ok": true,
    "count": 38,
    "raw": 127,
-   "at": "2026-12-11T05:34:09+09:00"
+   "at": "2026-12-11T10:07:06+09:00"
   },
   "catch": {
    "ok": true,
    "count": 0,
    "note": "비활성화됨",
-   "at": "2026-12-11T05:34:09+09:00"
+   "at": "2026-12-11T10:07:06+09:00"
   }
  },
  "jobs": [
@@ -37,7 +37,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518261",
    "first_seen": "2026-12-11T05:34:09+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50519454",
@@ -56,27 +56,27 @@
    "id": "jobkorea:50493223",
    "source": "jobkorea",
    "title": "[모윰] 제품 디자인 신입 및 경력 채용(정규직)",
-   "company": "㈜두두스토리",
-   "location": "서울 서초구",
+   "company": "",
+   "location": "",
    "experience": "신입",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50493223",
    "first_seen": "2026-12-10T03:41:00+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50512474",
    "source": "jobkorea",
    "title": "(주)새미쥬얼리에서 함께할 제품디자이너를 모십니다.",
-   "company": "(주)새미쥬얼리",
-   "location": "서울 종로구",
-   "experience": "신입",
+   "company": "",
+   "location": "",
+   "experience": "",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512474",
    "first_seen": "2026-12-10T03:41:00+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50501888",
@@ -89,7 +89,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501888",
    "first_seen": "2026-12-09T05:01:16+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50493114",
@@ -102,20 +102,20 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50493114",
    "first_seen": "2026-12-09T05:01:16+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50492322",
    "source": "jobkorea",
    "title": "[모윰] 제품 디자인 신입 및 경력 채용(정규직)",
-   "company": "",
-   "location": "",
+   "company": "㈜쁘띠엘린",
+   "location": "서울 서초구",
    "experience": "신입",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492322",
    "first_seen": "2026-12-07T18:22:30+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50497077",
@@ -128,7 +128,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50497077",
    "first_seen": "2026-12-07T18:22:30+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50447322",
@@ -141,7 +141,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50447322",
    "first_seen": "2026-12-06T01:49:22+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50488898",
@@ -154,20 +154,20 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488898",
    "first_seen": "2026-12-06T01:49:22+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50489545",
    "source": "jobkorea",
    "title": "제품 및 산업 디자인 가능한 디자이너",
-   "company": "㈜보보코퍼레이션",
-   "location": "서울 서초구",
-   "experience": "신입",
+   "company": "",
+   "location": "",
+   "experience": "",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50489545",
    "first_seen": "2026-12-05T01:39:13+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50478638",
@@ -180,7 +180,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50478638",
    "first_seen": "2026-12-05T01:39:13+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50482658",
@@ -212,14 +212,14 @@
    "id": "jobkorea:50472572",
    "source": "jobkorea",
    "title": "디자인팀 (제품디자인) - 경력 채용",
-   "company": "",
-   "location": "",
-   "experience": "",
+   "company": "㈜유니맥스 이엔엘",
+   "location": "인천 서구",
+   "experience": "신입",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472572",
    "first_seen": "2026-12-04T05:55:07+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50436561",
@@ -232,7 +232,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436561",
    "first_seen": "2026-12-03T18:49:33+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50472421",
@@ -245,7 +245,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472421",
    "first_seen": "2026-12-03T01:37:06+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50467089",
@@ -258,7 +258,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467089",
    "first_seen": "2026-12-02T01:58:11+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50450420",
@@ -310,7 +310,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50461368",
    "first_seen": "2026-12-01T18:45:49+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50454956",
@@ -323,7 +323,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50454956",
    "first_seen": "2026-12-01T05:49:55+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50447847",
@@ -336,7 +336,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50447847",
    "first_seen": "2026-11-30T01:43:44+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50417755",
@@ -362,7 +362,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445436",
    "first_seen": "2026-11-29T01:38:08+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50432436",
@@ -375,20 +375,20 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50432436",
    "first_seen": "2026-11-26T03:25:51+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50424784",
    "source": "jobkorea",
    "title": "산업디자이너 채용 / 생활용품 제품개발·제품디자인",
-   "company": "서연에스앤씨",
-   "location": "서울 강서구",
-   "experience": "신입",
+   "company": "",
+   "location": "",
+   "experience": "",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50424784",
    "first_seen": "2026-11-25T04:20:24+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50425434",
@@ -401,7 +401,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50425434",
    "first_seen": "2026-11-25T04:20:24+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50419873",
@@ -446,40 +446,40 @@
    "id": "jobkorea:50418170",
    "source": "jobkorea",
    "title": "[디자인랩] 제품 디자이너 매니저",
-   "company": "",
-   "location": "",
-   "experience": "",
+   "company": "㈜더파운더즈",
+   "location": "서울특별시",
+   "experience": "신입",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50418170",
    "first_seen": "2026-11-24T19:38:20+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50418898",
    "source": "jobkorea",
    "title": "제품디자이너 채용",
-   "company": "",
-   "location": "",
-   "experience": "",
+   "company": "㈜누리플러스",
+   "location": "인천 서구",
+   "experience": "신입",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50418898",
    "first_seen": "2026-11-24T04:51:28+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50414123",
    "source": "jobkorea",
    "title": "문구 브랜드 포포팬시 제품디자이너",
-   "company": "영프라자㈜",
-   "location": "경기 남양주시",
-   "experience": "신입",
+   "company": "",
+   "location": "",
+   "experience": "",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50414123",
    "first_seen": "2026-11-24T04:51:28+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50417845",
@@ -492,7 +492,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50417845",
    "first_seen": "2026-11-24T04:51:28+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50359639",
@@ -524,14 +524,14 @@
    "id": "jobkorea:50399302",
    "source": "jobkorea",
    "title": "3D 제품디자인, 전시조형물 디자인 신입/경력 모집",
-   "company": "",
-   "location": "",
+   "company": "㈜라인시스템",
+   "location": "경기 고양시",
    "experience": "신입",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50399302",
    "first_seen": "2026-11-21T01:42:34+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50405846",
@@ -570,7 +570,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388925",
    "first_seen": "2026-11-19T01:57:08+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50381490",
@@ -583,7 +583,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50381490",
    "first_seen": "2026-11-19T01:57:08+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50336017",
@@ -667,14 +667,14 @@
    "id": "jobkorea:50364745",
    "source": "jobkorea",
    "title": "제품 디자인  담당자 채용",
-   "company": "㈜빈아코리아",
-   "location": "서울 금천구",
-   "experience": "신입",
+   "company": "",
+   "location": "",
+   "experience": "",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50364745",
    "first_seen": "2026-11-14T10:20:26+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50362059",
@@ -693,14 +693,14 @@
    "id": "jobkorea:50358158",
    "source": "jobkorea",
    "title": "감각적인 산업디자이너 제품디자인 및  3D 모델링, 그래픽 상세페이지",
-   "company": "",
-   "location": "",
-   "experience": "",
+   "company": "바닐라모바일",
+   "location": "인천 부평구",
+   "experience": "신입",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50358158",
    "first_seen": "2026-11-13T01:34:59+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50352172",
@@ -713,7 +713,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50352172",
    "first_seen": "2026-11-13T01:34:59+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50326019",
@@ -745,14 +745,14 @@
    "id": "jobkorea:50326549",
    "source": "jobkorea",
    "title": "태주공업(주) 개발팀-제품디자인 채용",
-   "company": "",
-   "location": "",
-   "experience": "",
+   "company": "태주공업㈜",
+   "location": "인천 남동구",
+   "experience": "신입",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50326549",
    "first_seen": "2026-11-12T00:52:01+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50309587",
@@ -830,7 +830,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50315464",
    "first_seen": "2026-11-08T09:17:26+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50319202",
@@ -882,7 +882,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50284557",
    "first_seen": "2026-11-04T10:07:04+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50291052",
@@ -973,7 +973,7 @@
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50214513",
    "first_seen": "2026-11-01T08:58:16+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50275655",
@@ -1070,14 +1070,14 @@
    "id": "jobkorea:50242685",
    "source": "jobkorea",
    "title": "아남전자(주) 연구지원팀(제품디자인&연구지원) 경력 채용",
-   "company": "아남전자㈜",
-   "location": "서울 구로구",
-   "experience": "신입",
+   "company": "",
+   "location": "",
+   "experience": "",
    "exp_min": null,
    "extra": "",
    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50242685",
    "first_seen": "2026-10-28T09:19:22+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:50127238",
@@ -3001,7 +3001,7 @@
    "extra": "",
    "url": "https://www.wanted.co.kr/wd/370748",
    "first_seen": "2026-07-16T12:31:55+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:49549161",
@@ -3079,7 +3079,7 @@
    "extra": "",
    "url": "https://www.wanted.co.kr/wd/375137",
    "first_seen": "2026-07-15T14:22:55+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:49565621",
@@ -3105,7 +3105,7 @@
    "extra": "",
    "url": "https://www.wanted.co.kr/wd/373749",
    "first_seen": "2026-07-14T18:07:59+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "wanted:373396",
@@ -3118,7 +3118,7 @@
    "extra": "",
    "url": "https://www.wanted.co.kr/wd/373396",
    "first_seen": "2026-07-14T18:07:59+09:00",
-   "last_seen": "2026-12-11T05:34:09+09:00"
+   "last_seen": "2026-12-11T10:07:06+09:00"
   },
   {
    "id": "jobkorea:49516354",
